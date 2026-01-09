@@ -1,8 +1,87 @@
-import { registerRootComponent } from 'expo';
-
-import App from './App';
-
-// registerRootComponent calls AppRegistry.registerComponent('main', () => App);
-// It also ensures that whether you load the app in Expo Go or in a native build,
-// the environment is set up appropriately
-registerRootComponent(App);
+// File: src/theme/index.ts
+export const theme = {
+  colors: {
+    light: {
+      background: '#F5F7FA',
+      surface: '#FFFFFF',
+      primary: '#5B9FED',
+      secondary: '#6366F1',
+      text: '#1F2937',
+      textSecondary: '#6B7280',
+      border: '#E5E7EB',
+      success: '#10B981',
+      warning: '#F59E0B',
+      error: '#EF4444',
+      info: '#3B82F6',
+      // Level colors (pastel palette)
+      levelA1: '#E3F2FD',
+      levelA2: '#E8F5E9',
+      levelB1: '#FFF9C4',
+      levelB2: '#FFE0B2',
+      levelC1: '#FCE4EC',
+      levelC2: '#F3E5F5',
+      // Icon backgrounds
+      iconBlue: '#5B9FED',
+      iconGreen: '#4CAF50',
+      iconYellow: '#FFC107',
+      iconOrange: '#FF9800',
+      iconPink: '#E91E63',
+      iconPurple: '#9C27B0',
+      iconCyan: '#00BCD4',
+      iconTeal: '#009688',
+    },
+    dark: {
+      background: '#1A1D2E',
+      surface: '#252837',
+      primary: '#5B9FED',
+      secondary: '#818CF8',
+      text: '#F9FAFB',
+      textSecondary: '#9CA3AF',
+      border: '#374151',
+      success: '#10B981',
+      warning: '#F59E0B',
+      error: '#EF4444',
+      info: '#3B82F6',
+      // Level colors (darker pastel palette)
+      levelA1: '#1E3A5F',
+      levelA2: '#1E4620',
+      levelB1: '#4A3F1E',
+      levelB2: '#4A2F1E',
+      levelC1: '#4A1E3A',
+      levelC2: '#3A1E4A',
+      // Icon backgrounds
+      iconBlue: '#4A7FCD',
+      iconGreen: '#3C8F40',
+      iconYellow: '#CFA107',
+      iconOrange: '#CF7800',
+      iconPink: '#C91E53',
+      iconPurple: '#7C1790',
+      iconCyan: '#009CB4',
+      iconTeal: '#007668',
+    },
+  },
+  spacing: {
+    xs: 4,
+    sm: 8,
+    md: 16,
+    lg: 24,
+    xl: 32,
+    xxl: 40,
+  },
+  typography: {
+    h1: { fontSize: 28, fontWeight: '700' as const, lineHeight: 36 },
+    h2: { fontSize: 24, fontWeight: '700' as const, lineHeight: 32 },
+    h3: { fontSize: 18, fontWeight: '600' as const, lineHeight: 26 },
+    body: { fontSize: 16, fontWeight: '400' as const, lineHeight: 24 },
+    caption: { fontSize: 14, fontWeight: '400' as const, lineHeight: 20 },
+    small: { fontSize: 12, fontWeight: '400' as const, lineHeight: 16 },
+  },
+  borderRadius: {
+    sm: 8,
+    md: 12,
+    lg: 16,
+    xl: 20,
+    xxl: 24,
+    round: 999,
+  },
+};
